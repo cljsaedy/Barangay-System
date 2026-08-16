@@ -1,58 +1,187 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Barangay New Era Management System
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+A Laravel-based academic barangay management system developed as a school project, using **Barangay New Era** as the sample barangay context.
 
-## About Laravel
+The system provides a centralized web application for managing resident records, households, documents, blotter cases, business permits, barangay officials, committees, users, and reports.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Features
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### 👥 Resident Management
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+- Manage resident records
+- View resident information and statistics
+- Manage household relationships
+- Restore deleted resident records
 
-## Learning Laravel
+### 🏠 Household Management
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+- Create and manage household records
+- View household members
+- Add and remove household members
+- Track household information
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### 📄 Document Issuance
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+- Manage issued barangay documents
+- Track document records
+- Print documents
+- Restore and manage deleted records
 
-## Agentic Development
+### ⚖️ Blotter Management
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+- Record blotter cases
+- Manage case information and status
+- Attach supporting evidence
+- View and print blotter records
+- Restore and manage deleted records
 
-```bash
-composer require laravel/boost --dev
+### 💼 Business Permits
 
-php artisan boost:install
+- Manage business permit records
+- View permit statistics
+- Track active permits
+- Renew permits
+- Print permits
+
+### 👤 Barangay Officials
+
+- Manage barangay official records
+- Record positions and status
+- View official information
+
+### 🏛️ Committees
+
+- Manage barangay committees
+- Record committee information
+- Assign committee chairpersons
+- Attach supporting files
+
+### 🔐 User and Role Management
+
+- User authentication
+- User management
+- Role-based access
+- Support for different system roles
+- Activity logging
+
+### 📊 Dashboard and Reports
+
+- View system statistics
+- Resident and household statistics
+- Document statistics
+- Blotter statistics
+- Business permit statistics
+- Generate reports
+- Export data to Excel
+
+### 💾 Data Management
+
+- Soft-delete functionality
+- Restore deleted records
+- Permanent deletion for authorized users
+- Database backup functionality
+
+## Technologies Used
+
+- **PHP**
+- **Laravel 13**
+- **Blade** — server-side templating
+- **MySQL** — database
+- **Vite** — frontend asset development
+- **Maatwebsite Excel** — Excel export
+- **Simple QrCode** — QR code generation
+- **Yajra Laravel DataTables** — data tables
+- **Pest** — testing
+
+## Screenshots
+
+### Login
+
+![Login](screenshots/Screenshot_1.png)
+
+### Dashboard
+
+![Dashboard](screenshots/Screenshot_2.png)
+
+### Resident Management
+
+![Resident Management](screenshots/Screenshot_3.png)
+
+### Document Management
+
+![Document Management](screenshots/Screenshot_4.png)
+
+### Blotter Management
+
+![Blotter Management](screenshots/Screenshot_5.png)
+
+### Business Permits
+
+![Business Permits](screenshots/Screenshot_6.png)
+
+### Household Management
+
+![Household Management](screenshots/Screenshot_7.png)
+
+### Barangay Officials
+
+![Barangay Officials](screenshots/Screenshot_8.png)
+
+### Committees
+
+![Committees](screenshots/Screenshot_9.png)
+
+### Reports
+
+![Reports](screenshots/Screenshot_10.png)
+
+### Permit Sample
+
+![User and Role Management](screenshots/Screenshot_11.png)
+
+## Project Structure
+
+```text
+Barangay-System/
+├── app/
+│   ├── Http/
+│   │   ├── Controllers/
+│   │   └── Middleware/
+│   ├── Models/
+│   └── Providers/
+├── database/
+│   ├── factories/
+│   ├── migrations/
+│   └── seeders/
+├── resources/
+│   ├── css/
+│   ├── js/
+│   └── views/
+├── routes/
+│   └── web.php
+├── storage/
+├── tests/
+├── composer.json
+├── package.json
+└── README.md
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+## Sample Data
 
-## Contributing
+The system is populated with **seeded/sample data** for demonstration and testing purposes.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+The project uses **Barangay New Era** as its sample barangay context, based on the barangay where our school is located.
 
-## Code of Conduct
+Resident, household, business, document, blotter, and other operational records shown in the application are generated/sample data rather than an actual operational barangay database.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Publicly available information was used for the sample barangay officials displayed in the system.
 
-## Security Vulnerabilities
+## Project Context
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+This project was developed as an **academic school project** focused on building a web-based information management system for a barangay setting.
 
-## License
+The system brings multiple barangay administrative functions together into one application, covering records management, document issuance, blotter management, business permits, officials, committees, user roles, and reporting.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+## Status
+
+Completed academic project.
